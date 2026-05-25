@@ -7,7 +7,7 @@ const navItems = [
   { label: "Configuration", icon: "controls", href: "/configuration" },
   { label: "Admin", icon: "user" },
   { label: "Reports", icon: "report", href: "/reports" },
-  { label: "Transactions", icon: "swap" },
+  { label: "Transactions", icon: "swap", href: "/transactions" },
   { label: "Devices", icon: "device", href: "/devices" },
   { label: "Blocked", icon: "block", href: "/blocked" },
   { label: "APK Uploads", icon: "upload", href: "/apk-uploads" },
